@@ -15,7 +15,7 @@
   <a href="https://boatengadams.vercel.app"><img src="https://img.shields.io/badge/Portfolio-boatengadams.vercel.app-2F8FDC?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/adamsboateng"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="https://github.com/Boatengadams"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-  <a href="https://youtube.com/@bagsgraphics"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
+  <a href="https://www.youtube.com/@bags_graphics"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
   <a href="https://instagram.com/bagsgraphics"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
   <a href="https://x.com/Bagsgraphics"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X"/></a>
 </p>
@@ -345,7 +345,7 @@ I'm open to:
 <a href="https://github.com/Boatengadams">
 <img src="https://img.shields.io/badge/GitHub-Boatengadams-181717?style=flat-square&logo=github&logoColor=white"/>
 </a>
-<a href="https://youtube.com/@bagsgraphics">
+<a href="https://www.youtube.com/@bags_graphics">
 <img src="https://img.shields.io/badge/YouTube-BAGS%20GRAPHICS-FF0000?style=flat-square&logo=youtube&logoColor=white"/>
 </a>
 <a href="https://instagram.com/bagsgraphics">
